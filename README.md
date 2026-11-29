@@ -1,6 +1,6 @@
 # <img src="docs/logo.svg" alt="Chapter" height="36" align="absmiddle"> unsilo
 
-[![npm version](https://img.shields.io/npm/v/@chapterdev/unsilo)](https://www.npmjs.com/package/@chapterdev/unsilo) [![License: MIT](https://img.shields.io/npm/l/@chapterdev/unsilo)](LICENSE)
+[![npm version](https://img.shields.io/npm/v/@chapterdev/unsilo)](https://www.npmjs.com/package/@chapterdev/unsilo) [![License: MIT](https://img.shields.io/github/license/chapter-dev-pty-ltd/unsilo)](LICENSE)
 
 ### Make your harness multiplayer (powered by Vercel Board)
 
