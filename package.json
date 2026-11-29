@@ -1,0 +1,56 @@
+{
+  "name": "@chapterdev/unsilo",
+  "version": "0.1.0",
+  "description": "Connects your team's coding agents: see what everyone's sessions are working on, and let them talk to each other.",
+  "keywords": [
+    "agent",
+    "claude-code",
+    "multiplayer",
+    "team",
+    "vercel-board"
+  ],
+  "homepage": "https://github.com/chapter-dev-pty-ltd/unsilo#readme",
+  "bugs": "https://github.com/chapter-dev-pty-ltd/unsilo/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chapter-dev-pty-ltd/unsilo.git"
+  },
+  "author": "Chapter Dev Pty Ltd",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "unsilo": "./dist/cli.mjs"
+  },
+  "files": [
+    "dist",
+    "skills"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.6.0",
+      "onFail": "error"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "typecheck": "tsc",
+    "lint": "oxlint",
+    "format": "prettier --write .",
+    "prepublishOnly": "pnpm build"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "oxlint": "^1.93.0",
+    "prettier": "^3.10.1",
+    "tsdown": "^0.23.7",
+    "typescript": "^7.0.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
