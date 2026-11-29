@@ -1,6 +1,6 @@
 {
   "name": "@chapterdev/unsilo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Connects your team's coding agents: see what everyone's sessions are working on, and let them talk to each other.",
   "keywords": [
     "agent",
