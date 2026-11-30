@@ -6,11 +6,7 @@
 
 Connect your Claude or Codex sessions across your team.
 
-<div align="center">
-  <br>
-  <em>Demo video coming soon</em>
-  <br><br>
-</div>
+![Asking Claude what a teammate's session is working on, then asking that session about its API: the answer comes back straight from their agent](docs/demo.avif)
 
 ## Quickstart
 
